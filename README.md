@@ -16,7 +16,7 @@
 ## Встановлення
 
 ```bash
-git clone <URL репозиторію>
+git clone https://github.com/MaxSvystun43/research-pipeline.git
 cd research-pipeline
 python -m venv .venv
 .venv\Scripts\activate          # Windows;  Linux/macOS: source .venv/bin/activate
@@ -98,4 +98,4 @@ mlflow ui --backend-store-uri sqlite:///mlflow.db     # http://127.0.0.1:5000
 
 ## Контакти
 
-Свистун М. В. — [ваш email]
+Свистун М. В. — https://github.com/MaxSvystun43
